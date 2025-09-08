@@ -1,46 +1,83 @@
-# Getting Started with Create React App
+# Kuaför Randevu Sistemi
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Bu proje, kuaför ve güzellik salonları için modern ve kullanıcı dostu bir online randevu sistemidir. Mobil uyumlu, React ve TypeScript ile geliştirilmiştir.
 
-## Available Scripts
+## Özellikler
 
-In the project directory, you can run:
+### Müşteri Tarafı
+- Salon bilgileri (isim, adres, iletişim) görüntüleme
+- Hizmet listesi (kart tasarımıyla)
+- Randevu akışı:
+  - Hizmet seçimi
+  - Tarih seçimi (takvim)
+  - Uygun saat slotları görüntüleme
+  - Personel seçimi (opsiyonel)
+  - Kişisel bilgileri girme
+  - Randevu özeti ve onaylama
 
-### `npm start`
+### Yönetici Tarafı
+- Dashboard özeti (randevu sayısı, doluluk oranı, vb.)
+- Günlük/haftalık randevu listesi
+- Randevu durumu takibi (Bekliyor/Onaylı/Tamamlandı/İptal)
+- Müşteri geçmişi
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## Kullanılan Teknolojiler
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- React
+- TypeScript
+- React Router (sayfa yönlendirmeleri için)
+- TailwindCSS (stil için)
+- Styled Components (özel komponent stilleri için)
+- React DatePicker (tarih seçimi için)
+- date-fns (tarih formatlama için)
 
-### `npm test`
+## Kurulum
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Repoyu klonlayın:
+```
+git clone https://github.com/yourusername/kuafor-randevu.git
+```
 
-### `npm run build`
+2. Proje dizinine gidin:
+```
+cd kuafor-randevu
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+3. Bağımlılıkları yükleyin:
+```
+npm install
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+4. Uygulamayı başlatın:
+```
+npm start
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Dizin Yapısı
 
-### `npm run eject`
+```
+src/
+├── assets/        # Görseller ve diğer statik dosyalar
+├── components/    # Yeniden kullanılabilir komponentler
+├── context/       # React context
+├── hooks/         # Özel React hooks
+├── pages/         # Sayfalar
+├── types/         # TypeScript tip tanımlamaları
+└── utils/         # Yardımcı fonksiyonlar
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Tasarım Detayları
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Renk Paleti
+- Altın: #C6A15B
+- Siyah: #111111
+- Açık Gri: #F6F7F9
+- Orta Gri: #E5E7EB
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### Tipografi
+- Başlıklar: Playfair Display
+- Metin: Inter
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## Lisans
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+Bu proje [MIT lisansı](LICENSE) altında lisanslanmıştır.
